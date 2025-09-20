@@ -1,0 +1,25 @@
+{
+  "id": "root",
+  "name": "My_PC",
+  "type": "folder",
+  "children": [
+    {
+      "id": "1",
+      "name": "Documents",
+      "type": "folder",
+      "children": [
+        { "id": "1-1", "name": "Report.docx", "type": "file" },
+        { "id": "1-2", "name": "Budget.xlsx", "type": "file" }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Photos",
+      "type": "folder",
+      "children": [
+        { "id": "2-1", "name": "Vacation.jpg", "type": "file" },
+        { "id": "2-2", "name": "Family.png", "type": "file" }
+      ]
+    }
+  ]
+}
